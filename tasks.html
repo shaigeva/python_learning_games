@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Tasks 🎮</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            background-color: #f0f8ff;
+            color: #333;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: #2c3e50;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .card h2 {
+            margin-top: 0;
+            color: #e74c3c;
+            font-size: 22px;
+        }
+        .task-text {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+        details {
+            margin-top: 10px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #2980b9;
+            font-size: 18px;
+            padding: 6px 0;
+        }
+        summary:hover {
+            color: #1a5276;
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 14px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        .change {
+            color: #a6e22e;
+            font-weight: bold;
+        }
+        .old {
+            color: #f92672;
+            text-decoration: line-through;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎮 Game Tasks</h1>
+<p style="text-align: center; font-size: 18px;">Open <strong>game.py</strong> in VS Code. Do these tasks one by one.<br>Run the game after each change to see what happens!</p>
+
+<!-- Task 1 -->
+<div class="card">
+    <h2>Task 1: Change the sky color</h2>
+    <p class="task-text">Change the background color to green.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>screen.fill</code> in the <code>draw</code> function. Change the color numbers inside it.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">    screen.fill((135, 206, 235))</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">    screen.fill((0, 200, 0))</span></pre>
+    </details>
+</div>
+
+<!-- Task 2 -->
+<div class="card">
+    <h2>Task 2: Make the basket bigger</h2>
+    <p class="task-text">Make the basket wider so it is easier to catch the fruit.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>basket_width</code> at the top of the file. Make the number bigger.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">basket_width = 100</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">basket_width = 160</span></pre>
+    </details>
+</div>
+
+<!-- Task 3 -->
+<div class="card">
+    <h2>Task 3: Make the fruit fall faster</h2>
+    <p class="task-text">Make the fruit come down faster.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>fruit_speed</code> at the top. Use a bigger number.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">fruit_speed = 3</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">fruit_speed = 6</span></pre>
+    </details>
+</div>
+
+<!-- Task 4 -->
+<div class="card">
+    <h2>Task 4: Change the fruit color</h2>
+    <p class="task-text">Make the fruit yellow instead of red.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>fruit_color</code> at the top. Change the color numbers.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">fruit_color = (255, 0, 0)  # red</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">fruit_color = (255, 255, 0)  # yellow</span></pre>
+    </details>
+</div>
+
+<!-- Task 5 -->
+<div class="card">
+    <h2>Task 5: Make the basket faster</h2>
+    <p class="task-text">Make the basket move faster when you press the arrow keys.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>basket_speed</code> at the top. Use a bigger number.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">basket_speed = 5</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">basket_speed = 10</span></pre>
+    </details>
+</div>
+
+<!-- Task 6 -->
+<div class="card">
+    <h2>Task 6: Add a second fruit</h2>
+    <p class="task-text">Add another fruit that also falls down. Now you need to catch two!</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Copy the fruit variables and give them new names like <code>fruit2_x</code>, <code>fruit2_y</code>. Then draw and move the second fruit the same way as the first one.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p><strong>Step 1:</strong> Add new variables at the top, under the first fruit variables:</p>
+<pre><span class="change"># Second fruit
+fruit2_x = random.randint(20, 580)
+fruit2_y = -50
+fruit2_radius = 15
+fruit2_color = (0, 255, 0)  # green
+fruit2_speed = 4</span></pre>
+
+        <p><strong>Step 2:</strong> In the <code>draw</code> function, add this line after the first fruit is drawn:</p>
+<pre><span class="change">    screen.draw.filled_circle((fruit2_x, fruit2_y), fruit2_radius, fruit2_color)</span></pre>
+
+        <p><strong>Step 3:</strong> In the <code>update</code> function, add <code>fruit2_x</code> and <code>fruit2_y</code> to the <code>global</code> line:</p>
+<pre><span class="change">    global basket_x, fruit_x, fruit_y, score, fruit2_x, fruit2_y</span></pre>
+
+        <p><strong>Step 4:</strong> In the <code>update</code> function, add this code at the end (before <code>reset_fruit</code>):</p>
+<pre><span class="change">    # Move second fruit down
+    fruit2_y += fruit2_speed
+
+    # Check if second fruit reached the basket
+    if fruit2_y + fruit2_radius >= basket_y:
+        if basket_x <= fruit2_x <= basket_x + basket_width:
+            score += 1
+            fruit2_x = random.randint(20, 580)
+            fruit2_y = -50
+        elif fruit2_y > HEIGHT:
+            fruit2_x = random.randint(20, 580)
+            fruit2_y = -50</span></pre>
+    </details>
+</div>
+
+</body>
+</html>
