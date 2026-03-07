@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paint Canvas Tasks 🎨</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            background-color: #fff8f0;
+            color: #333;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: #2c3e50;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .card h2 {
+            margin-top: 0;
+            color: #e67e22;
+            font-size: 22px;
+        }
+        .task-text {
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+        details {
+            margin-top: 10px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #2980b9;
+            font-size: 18px;
+            padding: 6px 0;
+        }
+        summary:hover {
+            color: #1a5276;
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 14px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        .change {
+            color: #a6e22e;
+            font-weight: bold;
+        }
+        .old {
+            color: #f92672;
+            text-decoration: line-through;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎨 Paint Canvas Tasks</h1>
+<p style="text-align: center; font-size: 18px;">Open <strong>game.py</strong> in VS Code. Do these tasks one by one.<br>Run the game after each change to see what happens!</p>
+<p style="text-align: center; font-size: 16px;">Click anywhere to draw dots. Press <strong>C</strong> to clear.</p>
+
+<!-- Task 1 -->
+<div class="card">
+    <h2>Task 1: Blue dots</h2>
+    <p class="task-text">When I click, I want to draw blue dots instead of red.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Look at the top of the file. Find the line that sets the brush color. Blue in color numbers is <code>(0, 0, 255)</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">brush_color = (255, 0, 0)  # red</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">brush_color = (0, 0, 255)  # blue</span></pre>
+    </details>
+</div>
+
+<!-- Task 2 -->
+<div class="card">
+    <h2>Task 2: Tiny dots</h2>
+    <p class="task-text">The dots are too big. I want small dots.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Look at the top of the file. There is a number that controls how big the dots are. Try a smaller number like <code>8</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">brush_size = 20</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">brush_size = 8</span></pre>
+    </details>
+</div>
+
+<!-- Task 3 -->
+<div class="card">
+    <h2>Task 3: Dark background</h2>
+    <p class="task-text">I want to draw on a black background instead of white.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find the line that sets <code>bg_color</code>. Black in color numbers is <code>(0, 0, 0)</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">bg_color = (255, 255, 255)  # white</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">bg_color = (0, 0, 0)  # black</span></pre>
+    </details>
+</div>
+
+<!-- Task 4 -->
+<div class="card">
+    <h2>Task 4: Bigger canvas</h2>
+    <p class="task-text">The window is too small. I want a bigger drawing area.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Look at the very top. There are two numbers that control the size of the window. Make them bigger, like <code>800</code> and <code>600</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find these lines:</p>
+        <pre><span class="old">WIDTH = 600
+HEIGHT = 400</span></pre>
+        <p>Change them to:</p>
+        <pre><span class="change">WIDTH = 800
+HEIGHT = 600</span></pre>
+    </details>
+</div>
+
+<!-- Task 5 -->
+<div class="card">
+    <h2>Task 5: Random colors</h2>
+    <p class="task-text">I want every dot to be a different random color.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Look at the <code>on_mouse_down</code> function. Right now it uses <code>brush_color</code> for every dot. You can make a random color with <code>random.randint(0, 255)</code> — you need three numbers for red, green, and blue.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find the <code>on_mouse_down</code> function:</p>
+        <pre><span class="old">def on_mouse_down(pos):
+    # When you click, add a new dot
+    dots.append((pos[0], pos[1], brush_color, brush_size))</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">def on_mouse_down(pos):
+    # When you click, add a new dot with a random color
+    color = (random.randint(0, 255), random.randint(0, 255), random.randint(0, 255))
+    dots.append((pos[0], pos[1], color, brush_size))</span></pre>
+    </details>
+</div>
+
+<!-- Task 6 -->
+<div class="card">
+    <h2>Task 6: Random sizes</h2>
+    <p class="task-text">I want every dot to be a different size too — some small, some big.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>In the <code>on_mouse_down</code> function, you can make a random size the same way you made a random color. Use <code>random.randint(5, 30)</code> to pick a size between 5 and 30.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>In the <code>on_mouse_down</code> function, change it to:</p>
+        <pre><span class="change">def on_mouse_down(pos):
+    # When you click, add a new dot with random color and size
+    color = (random.randint(0, 255), random.randint(0, 255), random.randint(0, 255))
+    size = random.randint(5, 30)
+    dots.append((pos[0], pos[1], color, size))</span></pre>
+    </details>
+</div>
+
+<!-- Task 7 -->
+<div class="card">
+    <h2>Task 7: Draw squares</h2>
+    <p class="task-text">I want to draw squares instead of circles.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Look inside the <code>draw</code> function. Find the line that draws a circle. You can draw a square using <code>screen.draw.filled_rect</code> instead. A Rect needs four numbers: <code>Rect(x, y, width, height)</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>In the <code>draw</code> function, find this line:</p>
+        <pre><span class="old">        screen.draw.filled_circle((x, y), size, color)</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">        screen.draw.filled_rect(Rect(x, y, size, size), color)</span></pre>
+    </details>
+</div>
+
+<!-- Task 8 -->
+<div class="card">
+    <h2>Task 8: Show how many dots</h2>
+    <p class="task-text">I want to see a number on the screen that shows how many dots I drew.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>In the <code>draw</code> function, at the end, add a line that draws text on the screen. You can count the dots with <code>len(dots)</code>. Use <code>screen.draw.text</code> to show it.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>At the end of the <code>draw</code> function, add this line:</p>
+        <pre><span class="change">    screen.draw.text("Dots: " + str(len(dots)), (10, 10), color="black", fontsize=30)</span></pre>
+    </details>
+</div>
+
+<!-- Task 9 -->
+<div class="card">
+    <h2>Task 9: Undo the last dot</h2>
+    <p class="task-text">I want to press <strong>U</strong> to remove the last dot I drew.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Look at the <code>on_key_down</code> function. It already checks for the C key. Add another check for the U key. You can remove the last item from a list with <code>.pop()</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>In the <code>on_key_down</code> function, add these lines after the clear code:</p>
+        <pre><span class="change">    # Press U to undo the last dot
+    if key == keys.U:
+        if len(dots) > 0:
+            dots.pop()</span></pre>
+    </details>
+</div>
+
+<!-- Task 10 -->
+<div class="card">
+    <h2>Task 10: Paint while dragging</h2>
+    <p class="task-text">I want to draw many dots while I hold the mouse button and drag, not just when I click.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>There is a function called <code>on_mouse_move</code> that runs when you move the mouse. It gets a <code>pos</code> and a <code>buttons</code> value. You can check if the left button is held with <code>buttons.left</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Add this new function after <code>on_mouse_down</code>:</p>
+        <pre><span class="change">def on_mouse_move(pos, buttons):
+    # Draw dots while dragging with the mouse button held
+    if buttons.left:
+        color = (random.randint(0, 255), random.randint(0, 255), random.randint(0, 255))
+        size = random.randint(5, 30)
+        dots.append((pos[0], pos[1], color, size))</span></pre>
+    </details>
+</div>
+
+</body>
+</html>
