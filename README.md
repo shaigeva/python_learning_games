@@ -1,6 +1,6 @@
-# Catch the Falling Fruit 🍎
+# Python Learning Games 🎮
 
-A simple Python game for kids to learn programming. The kid plays the game, then follows tasks to change the code and see what happens.
+Simple Python games for kids to learn programming. Each game has its own folder with a `game.py` to play and a `tasks.html` with coding tasks.
 
 ## Setup (for parents)
 
@@ -25,18 +25,24 @@ cd python_learning_game
 uv sync
 ```
 
-This installs Python and everything the game needs. You only need to do this once.
+This installs Python and everything the games need. You only need to do this once.
 
-### 3. Run the game
+### 3. Pick a game and play
+
+Each game is in its own folder. To run a game:
 
 ```bash
-uv run pgzrun game.py
+uv run pgzrun catch_the_fruit/game.py
 ```
-
-A window will open with the game. Use the left and right arrow keys to move the basket and catch the fruit!
 
 ### 4. Start the tasks
 
-1. Open `tasks.html` in a web browser (double-click the file)
-2. Open `game.py` in VS Code
+1. Open the game's `tasks.html` in a web browser (double-click the file)
+2. Open the game's `game.py` in VS Code
 3. Follow the tasks one by one — change the code, save, and run the game again to see what happens!
+
+## Games
+
+| Folder | Game | What you do |
+|--------|------|-------------|
+| `catch_the_fruit/` | Catch the Falling Fruit | Move a basket to catch falling fruit |
