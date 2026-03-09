@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paint Canvas Tasks 🎨</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            background-color: #fff8f0;
+            color: #333;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: #2c3e50;
+        }
+        .intro {
+            text-align: center;
+            font-size: 18px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .card h2 {
+            margin-top: 0;
+            color: #e67e22;
+            font-size: 22px;
+        }
+        .learn {
+            background: #eaf6ff;
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin-bottom: 14px;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .task-text {
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+        details {
+            margin-top: 10px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #2980b9;
+            font-size: 18px;
+            padding: 6px 0;
+        }
+        summary:hover {
+            color: #1a5276;
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 14px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        .change {
+            color: #a6e22e;
+            font-weight: bold;
+        }
+        .old {
+            color: #f92672;
+            text-decoration: line-through;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 17px;
+        }
+        .same {
+            color: #66d9ef;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎨 Paint Canvas Tasks</h1>
+<p class="intro">Open <strong>game.py</strong> in VS Code. Do these tasks one by one.<br>
+Run the game after each change to see what happens!<br>
+Click anywhere to draw dots. Press <strong>C</strong> to clear.</p>
+
+<!-- Task 1 -->
+<div class="card">
+    <h2>Task 1: Find the brush size</h2>
+    <div class="learn">
+        Look at the code in <code>game.py</code>. Near the top you see this line:
+        <pre>brush_size = 20</pre>
+        This is called a <strong>variable</strong>. A variable is a <strong>name</strong> that holds a <strong>value</strong>.<br>
+        The name is <code>brush_size</code>. The value is <code>20</code>.<br>
+        The <code>=</code> sign means "put this value into this name".
+    </div>
+    <p class="task-text">Make the dots bigger. Change the brush size to 40.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find the line <code>brush_size = 20</code> near the top. Change <code>20</code> to <code>40</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">brush_size = 20</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">brush_size = 40</span></pre>
+    </details>
+</div>
+
+<!-- Task 2 -->
+<div class="card">
+    <h2>Task 2: Now make them tiny</h2>
+    <div class="learn">
+        You just changed a variable! When you change the number, the dots change too.
+        That is because the computer uses the name <code>brush_size</code> later in the code. Whatever number you put there, that is how big the dots will be.
+    </div>
+    <p class="task-text">Make the dots very small. Try the number 5.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Same line as before: change <code>brush_size = 40</code> to <code>brush_size = 5</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">brush_size = 40</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">brush_size = 5</span></pre>
+    </details>
+</div>
+
+<!-- Task 3 -->
+<div class="card">
+    <h2>Task 3: Where is brush_size used?</h2>
+    <div class="learn">
+        You changed <code>brush_size</code> at the top and the dots changed. But <strong>why</strong>?<br><br>
+        Look further down in the code. Find this line:
+        <pre>    dots.append((pos[0], pos[1], brush_color, brush_size))</pre>
+        See? The name <code>brush_size</code> appears here! When the computer reads this line, it looks up the name <code>brush_size</code> and uses the value you put there (right now that is <code>5</code>).<br><br>
+        So writing <code>brush_size</code> here is <strong>the same</strong> as writing <code>5</code> here. The name is just a shortcut for the value.
+    </div>
+    <p class="task-text">Try it! Replace the word <code>brush_size</code> in that line with the number <code>5</code>. Run the game — it should work exactly the same!</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find the line with <code>dots.append</code>. Replace the word <code>brush_size</code> with the number <code>5</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Find this line:</p>
+        <pre><span class="old">    dots.append((pos[0], pos[1], brush_color, brush_size))</span></pre>
+        <p>Change it to:</p>
+        <pre>    dots.append((pos[0], pos[1], brush_color, <span class="change">5</span>))</pre>
+        <p>Run the game. The dots are the same size! Because <code>brush_size</code> was just another way of saying <code>5</code>.</p>
+    </details>
+</div>
+
+<!-- Task 4 -->
+<div class="card">
+    <h2>Task 4: Why variables are useful</h2>
+    <div class="learn">
+        It works the same with <code>5</code> or with <code>brush_size</code>. So why use a variable?<br><br>
+        Because with a variable, you write the value <strong>once</strong> at the top, and the name can be used in <strong>many places</strong>. If you want to change the size, you change it in <strong>one place</strong> and it changes everywhere.<br><br>
+        Without a variable, you would have to find every <code>5</code> in the code and change each one. That is hard and easy to mess up!
+    </div>
+    <p class="task-text">Put the variable name back! Replace the <code>5</code> with <code>brush_size</code> again. Then change <code>brush_size</code> at the top to <code>20</code>.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>In the <code>dots.append</code> line, change <code>5</code> back to <code>brush_size</code>. Then at the top, change <code>brush_size = 5</code> to <code>brush_size = 20</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>The <code>dots.append</code> line should be:</p>
+        <pre>    dots.append((pos[0], pos[1], brush_color, <span class="change">brush_size</span>))</pre>
+        <p>And at the top:</p>
+        <pre><span class="change">brush_size = 20</span></pre>
+    </details>
+</div>
+
+<!-- Task 5 -->
+<div class="card">
+    <h2>Task 5: More variables</h2>
+    <div class="learn">
+        There are more variables at the top! Look:
+        <pre>WIDTH = 600
+HEIGHT = 400</pre>
+        <code>WIDTH</code> controls how wide the window is. <code>HEIGHT</code> controls how tall.<br>
+        Same idea — a name holds a value.
+    </div>
+    <p class="task-text">Make the window wider. Change WIDTH to 800.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>WIDTH = 600</code>. Change <code>600</code> to <code>800</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">WIDTH = 600</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">WIDTH = 800</span></pre>
+    </details>
+</div>
+
+<!-- Task 6 -->
+<div class="card">
+    <h2>Task 6: Taller window</h2>
+    <p class="task-text">Now make the window taller too. Change HEIGHT to 600.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>HEIGHT = 400</code>. Change <code>400</code> to <code>600</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">HEIGHT = 400</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">HEIGHT = 600</span></pre>
+    </details>
+</div>
+
+<!-- Task 7 -->
+<div class="card">
+    <h2>Task 7: How colors work</h2>
+    <div class="learn">
+        Look at this variable:
+        <pre>brush_color = (255, 0, 0)  # red</pre>
+        A color is made of <strong>three numbers</strong>: <code>(red, green, blue)</code>.<br>
+        Each number goes from <code>0</code> (none) to <code>255</code> (full).<br><br>
+        <code>(255, 0, 0)</code> means: <strong>full red</strong>, no green, no blue = red!<br>
+        <code>(0, 0, 255)</code> means: no red, no green, <strong>full blue</strong> = blue!
+    </div>
+    <p class="task-text">Make the dots blue.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Change <code>brush_color</code> so the first number is <code>0</code> and the last number is <code>255</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">brush_color = (255, 0, 0)  # red</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">brush_color = (0, 0, 255)  # blue</span></pre>
+    </details>
+</div>
+
+<!-- Task 8 -->
+<div class="card">
+    <h2>Task 8: Green dots</h2>
+    <p class="task-text">Make the dots green. Remember: the three numbers are (red, green, blue).</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Green means: no red, full green, no blue. The middle number should be <code>255</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">brush_color = (0, 0, 255)  # blue</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">brush_color = (0, 255, 0)  # green</span></pre>
+    </details>
+</div>
+
+<!-- Task 9 -->
+<div class="card">
+    <h2>Task 9: Mix colors — yellow</h2>
+    <div class="learn">
+        You can <strong>mix</strong> colors! Red + Green together = <strong>yellow</strong>.<br>
+        <code>(255, 255, 0)</code> = full red + full green + no blue = yellow.
+    </div>
+    <p class="task-text">Make the dots yellow.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Yellow is <code>(255, 255, 0)</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">brush_color = (0, 255, 0)  # green</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">brush_color = (255, 255, 0)  # yellow</span></pre>
+    </details>
+</div>
+
+<!-- Task 10 -->
+<div class="card">
+    <h2>Task 10: Mix colors — purple</h2>
+    <div class="learn">
+        Red + Blue = <strong>Purple</strong>.<br>
+        Can you figure out the three numbers?
+    </div>
+    <p class="task-text">Make the dots purple.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Purple is red + blue. First and last numbers are <code>255</code>, middle is <code>0</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="change">brush_color = (255, 0, 255)  # purple</span></pre>
+    </details>
+</div>
+
+<!-- Task 11 -->
+<div class="card">
+    <h2>Task 11: Your own color</h2>
+    <div class="learn">
+        You can use <strong>any number from 0 to 255</strong>, not just 0 and 255!<br>
+        Some examples:
+        <ul style="margin: 6px 0;">
+            <li><code>(255, 165, 0)</code> = orange</li>
+            <li><code>(255, 192, 203)</code> = pink</li>
+            <li><code>(0, 255, 255)</code> = light blue</li>
+            <li><code>(100, 100, 100)</code> = gray</li>
+        </ul>
+    </div>
+    <p class="task-text">Pick your favorite color! Try your own numbers.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Change the three numbers in <code>brush_color</code>. Try different numbers and see what color you get!</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>For example, orange:</p>
+        <pre><span class="change">brush_color = (255, 165, 0)  # orange</span></pre>
+    </details>
+</div>
+
+<!-- Task 12 -->
+<div class="card">
+    <h2>Task 12: Black background</h2>
+    <div class="learn">
+        There is another color variable: <code>bg_color</code>.<br>
+        "bg" is short for <strong>background</strong> — the color behind the dots.<br>
+        Right now it is <code>(255, 255, 255)</code>. All three numbers at max = <strong>white</strong>.<br>
+        All three numbers at zero = <strong>black</strong>.
+    </div>
+    <p class="task-text">Change the background to black.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>bg_color</code> and change it to <code>(0, 0, 0)</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">bg_color = (255, 255, 255)  # white</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">bg_color = (0, 0, 0)  # black</span></pre>
+    </details>
+</div>
+
+<!-- Task 13 -->
+<div class="card">
+    <h2>Task 13: The same trick with colors</h2>
+    <div class="learn">
+        Remember how <code>brush_size</code> is just a shortcut for a number?<br>
+        <code>brush_color</code> works the same way!<br><br>
+        Find this line again:
+        <pre>    dots.append((pos[0], pos[1], brush_color, brush_size))</pre>
+        The word <code>brush_color</code> here is <strong>the same</strong> as writing the color numbers directly. The variable is just a name for the value.
+    </div>
+    <p class="task-text">Replace <code>brush_color</code> in the <code>dots.append</code> line with actual color numbers like <code>(0, 255, 0)</code>. Run it — same thing!</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>In the <code>dots.append</code> line, replace the word <code>brush_color</code> with <code>(0, 255, 0)</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">    dots.append((pos[0], pos[1], brush_color, brush_size))</span></pre>
+        <p>Change it to:</p>
+        <pre>    dots.append((pos[0], pos[1], <span class="change">(0, 255, 0)</span>, brush_size))</pre>
+        <p>Run it. Green dots! The color numbers work directly — the variable was just a name for them.</p>
+    </details>
+</div>
+
+<!-- Task 14 -->
+<div class="card">
+    <h2>Task 14: Put the variable back</h2>
+    <div class="learn">
+        It works both ways — with the variable name or with the value directly.<br>
+        But variables are better because:
+        <ul>
+            <li>The name <code>brush_color</code> is easy to read and understand</li>
+            <li>You change the value in <strong>one place</strong> at the top</li>
+            <li>If you use the name in many places, they all change at once</li>
+        </ul>
+    </div>
+    <p class="task-text">Put <code>brush_color</code> back in the <code>dots.append</code> line (remove the color numbers you typed).</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Replace <code>(0, 255, 0)</code> in the <code>dots.append</code> line with the word <code>brush_color</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre>    dots.append((pos[0], pos[1], <span class="change">brush_color</span>, brush_size))</pre>
+    </details>
+</div>
+
+<!-- Task 15 -->
+<div class="card">
+    <h2>Task 15: Create your first variable!</h2>
+    <div class="learn">
+        So far you changed variables that already existed. Now you will <strong>make a new one</strong>!<br><br>
+        To create a variable, just write a name, then <code>=</code>, then a value:
+        <pre>title = "My Art"</pre>
+        This creates a variable called <code>title</code> that holds the text <code>"My Art"</code>.<br>
+        Text values go inside quote marks <code>"..."</code>. Numbers don't need quotes.
+    </div>
+    <p class="task-text">Add a new line near the top of the file (after <code>dots = []</code>). Create a variable called <code>title</code> with the value <code>"My Art"</code>.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>After the line <code>dots = []</code>, add a new line: <code>title = "My Art"</code></p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>After this line:</p>
+        <pre>dots = []</pre>
+        <p>Add this new line:</p>
+        <pre><span class="change">title = "My Art"</span></pre>
+        <p>Run the game. Nothing changed! That is OK — you created the variable, but you are not <strong>using</strong> it anywhere yet.</p>
+    </details>
+</div>
+
+<!-- Task 16 -->
+<div class="card">
+    <h2>Task 16: Use your variable</h2>
+    <div class="learn">
+        You created <code>title</code> but nothing happened. That is because the computer only stored the value — it did not <strong>do</strong> anything with it yet.<br><br>
+        To show text on the screen, you use this code inside the <code>draw</code> function:
+        <pre>    screen.draw.text(title, (10, 10), color="white", fontsize=30)</pre>
+        See how we write <code>title</code> instead of <code>"My Art"</code>? The variable name IS the value!
+    </div>
+    <p class="task-text">Add that line at the end of the <code>draw</code> function (after the <code>for</code> loop). Make sure it starts with 4 spaces!</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find the <code>draw</code> function. After the last line inside it, add the <code>screen.draw.text</code> line. It must start with 4 spaces to be inside the function.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>The <code>draw</code> function should now look like this:</p>
+        <pre>def draw():
+    screen.fill(bg_color)
+    for dot in dots:
+        x = dot[0]
+        y = dot[1]
+        color = dot[2]
+        size = dot[3]
+        screen.draw.filled_circle((x, y), size, color)
+<span class="change">    screen.draw.text(title, (10, 10), color="white", fontsize=30)</span></pre>
+    </details>
+</div>
+
+<!-- Task 17 -->
+<div class="card">
+    <h2>Task 17: Change your title</h2>
+    <div class="learn">
+        Now the screen shows "My Art". But where do you change it?<br>
+        At the <strong>top</strong>, where you created the variable! That is the power of variables — you change the value in one place.
+    </div>
+    <p class="task-text">Change the title to your name or anything you want.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>title = "My Art"</code> at the top. Change the text inside the quotes.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">title = "My Art"</span></pre>
+        <p>Change it to whatever you want:</p>
+        <pre><span class="change">title = "Cool Drawing"</span></pre>
+    </details>
+</div>
+
+<!-- Task 18 -->
+<div class="card">
+    <h2>Task 18: Create a color variable for the title</h2>
+    <div class="learn">
+        Right now the title color is written directly in the code: <code>color="white"</code>.<br>
+        You can make a variable for it instead! Then it is easy to change.
+    </div>
+    <p class="task-text">Create a new variable called <code>title_color</code> at the top (near your other variables). Set it to <code>(255, 255, 0)</code> for yellow. Then use it in the <code>screen.draw.text</code> line instead of <code>"white"</code>.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Step 1: Near the top, add <code>title_color = (255, 255, 0)</code>.<br>
+        Step 2: In the <code>screen.draw.text</code> line, change <code>color="white"</code> to <code>color=title_color</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>Near the top, add:</p>
+        <pre><span class="change">title_color = (255, 255, 0)  # yellow</span></pre>
+        <p>In the <code>draw</code> function, change the text line:</p>
+        <pre><span class="old">    screen.draw.text(title, (10, 10), color="white", fontsize=30)</span></pre>
+        <p>To:</p>
+        <pre>    screen.draw.text(title, (10, 10), color=<span class="change">title_color</span>, fontsize=30)</pre>
+    </details>
+</div>
+
+<!-- Task 19 -->
+<div class="card">
+    <h2>Task 19: Change the clear key</h2>
+    <div class="learn">
+        Look at the bottom of the code:
+        <pre>def on_key_down(key):
+    if key == keys.C:
+        dots.clear()</pre>
+        This is a <strong>function</strong> — a block of code with a name.<br>
+        <code>on_key_down</code> runs every time you press a key.<br>
+        The <code>if</code> checks: did you press <strong>C</strong>? If yes, clear all the dots.
+    </div>
+    <p class="task-text">Change it so pressing <strong>X</strong> clears the screen instead of <strong>C</strong>.</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Find <code>keys.C</code> and change the <code>C</code> to <code>X</code>.</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">    if key == keys.C:</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">    if key == keys.X:</span></pre>
+        <p>Now press X to clear! Then change it back to C if you prefer (C = Clear).</p>
+    </details>
+</div>
+
+<!-- Task 20 -->
+<div class="card">
+    <h2>Task 20: You are a programmer!</h2>
+    <div class="learn">
+        You learned a lot! Let's review:
+        <ul>
+            <li>A <strong>variable</strong> is a name that holds a value: <code>brush_size = 20</code></li>
+            <li>The <code>=</code> sign means "put this value into this name"</li>
+            <li>Using a variable name is <strong>the same</strong> as using the value directly</li>
+            <li>Variables are useful because you change the value in <strong>one place</strong></li>
+            <li>You can <strong>create new variables</strong> — just write <code>name = value</code></li>
+            <li>Colors are <strong>three numbers</strong>: <code>(red, green, blue)</code>, each 0 to 255</li>
+            <li>A <strong>function</strong> is a block of code with a name, like <code>def draw():</code></li>
+        </ul>
+    </div>
+    <p class="task-text">Pick a nice brush color, background color, and title. Draw something cool!</p>
+
+    <details>
+        <summary>💡 Hint</summary>
+        <p>Change <code>brush_color</code>, <code>bg_color</code>, <code>title</code>, and <code>title_color</code> at the top of the file. You know how!</p>
+    </details>
+
+    <details>
+        <summary>👀 Show me how</summary>
+        <p>For example:</p>
+        <pre><span class="change">brush_color = (0, 255, 255)  # light blue
+brush_size = 15
+bg_color = (30, 30, 60)  # dark blue
+title = "My Cool Art"
+title_color = (255, 255, 0)  # yellow</span></pre>
+    </details>
+</div>
+
+</body>
+</html>

@@ -47,3 +47,4 @@ uv run pgzrun catch_the_fruit/game.py
 |--------|------|-------------|
 | `catch_the_fruit/` | Catch the Falling Fruit | Move a basket to catch falling fruit |
 | `paint_canvas/` | Paint Canvas | Click to draw colorful dots on a canvas |
+| `paint_canvas_2/` | Paint Canvas (Beginner) | Same game, but tasks teach concepts from scratch |
