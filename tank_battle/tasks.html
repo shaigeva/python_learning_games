@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Battle Tasks 🎯</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            background-color: #f0f0e8;
+            color: #333;
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: #2c3e50;
+        }
+        .intro {
+            text-align: center;
+            font-size: 18px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .card h2 {
+            margin-top: 0;
+            color: #c0392b;
+            font-size: 22px;
+        }
+        .learn {
+            background: #eaf6ff;
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin-bottom: 14px;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+        .he {
+            direction: rtl;
+            text-align: right;
+            font-size: 19px;
+            line-height: 1.7;
+        }
+        .en {
+            direction: ltr;
+            text-align: left;
+            font-size: 18px;
+            color: #555;
+            line-height: 1.6;
+        }
+        .lang-divider {
+            border: none;
+            border-top: 1px dashed #ccc;
+            margin: 10px 0;
+        }
+        .task-text {
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+        details {
+            margin-top: 10px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #2980b9;
+            font-size: 18px;
+            padding: 6px 0;
+        }
+        summary:hover {
+            color: #1a5276;
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 14px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 16px;
+            line-height: 1.5;
+            direction: ltr;
+            text-align: left;
+        }
+        .change {
+            color: #a6e22e;
+            font-weight: bold;
+        }
+        .old {
+            color: #f92672;
+            text-decoration: line-through;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 17px;
+            direction: ltr;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎯 Tank Battle Tasks</h1>
+<p class="intro">
+    <span class="he">פתח את <strong>game.py</strong> ב-VS Code. עשה משימה אחת בכל פעם.</span><br>
+    <span class="en">Open <strong>game.py</strong> in VS Code. Do one task at a time.</span><br><br>
+    <span class="he">חצים ימינה ושמאלה להזיז את הטנק. רווח לירות!</span><br>
+    <span class="en">Arrow keys to move. Space to shoot!</span>
+</p>
+
+<!-- Task 1 -->
+<div class="card">
+    <h2>Task 1</h2>
+    <div class="learn">
+        <div class="he">
+            הסתכל על הקוד ב-<code>game.py</code>. ליד ההתחלה יש את השורה הזו:
+            <pre>tank_color = (0, 180, 0)  # green</pre>
+            זה נקרא <strong>משתנה</strong>. משתנה הוא <strong>שם</strong> שמחזיק <strong>ערך</strong>.<br>
+            השם הוא <code>tank_color</code>. הערך הוא <code>(0, 180, 0)</code>.<br>
+            הסימן <code>=</code> אומר "שים את הערך הזה בתוך השם הזה".
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            Look at the code in <code>game.py</code>. Near the top you see this line:
+            <pre>tank_color = (0, 180, 0)  # green</pre>
+            This is called a <strong>variable</strong>. A variable is a <strong>name</strong> that holds a <strong>value</strong>.<br>
+            The name is <code>tank_color</code>. The value is <code>(0, 180, 0)</code>.<br>
+            The <code>=</code> sign means "put this value into this name".
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הפוך את הטנק שלך לכחול.</span><br>
+        <span class="en">Make your tank blue.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא את <code>tank_color</code>. כחול בצבעים הוא <code>(0, 0, 255)</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>tank_color</code>. Blue in color numbers is <code>(0, 0, 255)</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">tank_color = (0, 180, 0)  # green</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">tank_color = (0, 0, 255)  # blue</span></pre>
+    </details>
+</div>
+
+<!-- Task 2 -->
+<div class="card">
+    <h2>Task 2</h2>
+    <div class="learn">
+        <div class="he">
+            שינית משתנה! כשאתה משנה את הערך, הטנק משתנה.<br>
+            עכשיו מצא משתנה אחר: <code>tank_speed = 5</code>. המספר הזה קובע כמה מהר הטנק שלך זז.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            You changed a variable! When you change the value, the tank changes.<br>
+            Now find another variable: <code>tank_speed = 5</code>. This number controls how fast your tank moves.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הפוך את הטנק שלך למהיר יותר.</span><br>
+        <span class="en">Make your tank faster.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שנה את <code>tank_speed</code> למספר יותר גדול, כמו <code>8</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Change <code>tank_speed</code> to a bigger number, like <code>8</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">tank_speed = 5</span></pre>
+        <p>Change it to:</p>
+        <pre><span class="change">tank_speed = 8</span></pre>
+    </details>
+</div>
+
+<!-- Task 3 -->
+<div class="card">
+    <h2>Task 3</h2>
+    <div class="learn">
+        <div class="he">
+            שינית את <code>tank_speed</code> למעלה והטנק נהיה מהיר. אבל <strong>למה</strong>?<br><br>
+            תסתכל למטה בקוד. מצא את השורה הזו:
+            <pre>        tank_x -= tank_speed</pre>
+            רואה? השם <code>tank_speed</code> מופיע כאן! כשהמחשב מגיע לשורה הזו, הוא מסתכל על השם <code>tank_speed</code> ומשתמש במספר ששמת שם (עכשיו זה <code>8</code>).<br><br>
+            אז לכתוב <code>tank_speed</code> כאן זה <strong>אותו דבר</strong> כמו לכתוב <code>8</code>. השם הוא פשוט קיצור של הערך.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            You changed <code>tank_speed</code> at the top and the tank got faster. But <strong>why</strong>?<br><br>
+            Look further down in the code. Find this line:
+            <pre>        tank_x -= tank_speed</pre>
+            See? The name <code>tank_speed</code> appears here! When the computer reads this line, it looks up the name and uses the number you put there (right now that is <code>8</code>).<br><br>
+            So writing <code>tank_speed</code> here is <strong>the same</strong> as writing <code>8</code>. The name is just a shortcut for the value.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">מצא את שתי השורות למטה בקוד ששם כתוב <code>tank_speed</code>. תחליף את המילה <code>tank_speed</code> במספר <code>8</code>. תריץ את המשחק — זה עובד אותו דבר!</span><br>
+        <span class="en">Find the two lines below where it says <code>tank_speed</code>. Replace the word <code>tank_speed</code> with the number <code>8</code>. Run the game — it works the same!</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא את <code>tank_x -= tank_speed</code> ואת <code>tank_x += tank_speed</code>. תחליף <code>tank_speed</code> ב-<code>8</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>tank_x -= tank_speed</code> and <code>tank_x += tank_speed</code>. Replace <code>tank_speed</code> with <code>8</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">        tank_x -= tank_speed</span></pre>
+        <p>Change to:</p>
+        <pre>        tank_x -= <span class="change">8</span></pre>
+        <p>And:</p>
+        <pre><span class="old">        tank_x += tank_speed</span></pre>
+        <p>Change to:</p>
+        <pre>        tank_x += <span class="change">8</span></pre>
+        <p class="he">תריץ. אותם תוצאות! כי <code>tank_speed</code> זה פשוט דרך אחרת לכתוב <code>8</code>.</p>
+        <p class="en">Run it. Same result! Because <code>tank_speed</code> was just another way of saying <code>8</code>.</p>
+    </details>
+</div>
+
+<!-- Task 4 -->
+<div class="card">
+    <h2>Task 4</h2>
+    <div class="learn">
+        <div class="he">
+            זה עובד אותו דבר עם <code>8</code> או עם <code>tank_speed</code>. אז למה להשתמש במשתנה?<br><br>
+            כי עם משתנה, אתה כותב את הערך <strong>פעם אחת</strong> למעלה, ומשתמש בשם בהרבה מקומות. אם אתה רוצה לשנות את המהירות, אתה משנה <strong>במקום אחד</strong> וזה משתנה בכל מקום.<br><br>
+            בלי משתנה, אתה צריך למצוא כל <code>8</code> בקוד ולשנות כל אחד. זה קשה וקל לטעות!
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            It works the same with <code>8</code> or with <code>tank_speed</code>. So why use a variable?<br><br>
+            Because with a variable, you write the value <strong>once</strong> at the top, and use the name in many places. If you want to change the speed, you change it in <strong>one place</strong> and it changes everywhere.<br><br>
+            Without a variable, you would have to find every <code>8</code> and change each one. That is hard and easy to mess up!
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">תחזיר את <code>tank_speed</code> במקום ה-<code>8</code> בשתי השורות.</span><br>
+        <span class="en">Put <code>tank_speed</code> back in both lines (replace the <code>8</code>).</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">תחליף <code>8</code> חזרה ל-<code>tank_speed</code> בשתי השורות.</p>
+        <hr class="lang-divider">
+        <p class="en">Replace <code>8</code> back to <code>tank_speed</code> in both lines.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre>        tank_x -= <span class="change">tank_speed</span></pre>
+        <p>And:</p>
+        <pre>        tank_x += <span class="change">tank_speed</span></pre>
+    </details>
+</div>
+
+<!-- Task 5 -->
+<div class="card">
+    <h2>Task 5</h2>
+    <div class="learn">
+        <div class="he">
+            יש עוד משתנים למעלה! <code>WIDTH</code> קובע כמה רחב החלון. <code>HEIGHT</code> קובע כמה גבוה.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            There are more variables at the top! <code>WIDTH</code> controls how wide the window is. <code>HEIGHT</code> controls how tall.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הפוך את החלון ליותר גדול — רחב 800 וגבוה 600.</span><br>
+        <span class="en">Make the window bigger — width 800 and height 600.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שנה <code>WIDTH = 600</code> ל-<code>800</code> ו-<code>HEIGHT = 500</code> ל-<code>600</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Change <code>WIDTH = 600</code> to <code>800</code> and <code>HEIGHT = 500</code> to <code>600</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">WIDTH = 600
+HEIGHT = 500</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">WIDTH = 800
+HEIGHT = 600</span></pre>
+    </details>
+</div>
+
+<!-- Task 6 -->
+<div class="card">
+    <h2>Task 6</h2>
+    <div class="learn">
+        <div class="he">
+            צבע נוצר משלושה מספרים: <code>(אדום, ירוק, כחול)</code>.<br>
+            כל מספר הוא מ-<code>0</code> (כלום) עד <code>255</code> (מקסימום).<br><br>
+            <code>(0, 180, 0)</code> = הרבה ירוק, בלי אדום, בלי כחול = ירוק!<br>
+            <code>(50, 50, 50)</code> = קצת מכל צבע = אפור כהה.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            A color is made of three numbers: <code>(red, green, blue)</code>.<br>
+            Each number goes from <code>0</code> (none) to <code>255</code> (full).<br><br>
+            <code>(0, 180, 0)</code> = lots of green, no red, no blue = green!<br>
+            <code>(50, 50, 50)</code> = a little of each = dark gray.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">שדה הקרב אפור כהה. הפוך אותו לירוק כהה כמו דשא.</span><br>
+        <span class="en">The battlefield is dark gray. Make it dark green like grass.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא את <code>bg_color</code>. ירוק כהה הוא <code>(0, 80, 0)</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>bg_color</code>. Dark green is <code>(0, 80, 0)</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">bg_color = (50, 50, 50)  # dark gray</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">bg_color = (0, 80, 0)  # dark green</span></pre>
+    </details>
+</div>
+
+<!-- Task 7 -->
+<div class="card">
+    <h2>Task 7</h2>
+    <p class="task-text">
+        <span class="he">הכדור שלך צהוב. הפוך אותו ללבן כדי שיהיה קל לראות אותו.</span><br>
+        <span class="en">Your bullet is yellow. Make it white so it is easy to see.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא <code>bullet_color</code>. לבן הוא <code>(255, 255, 255)</code> — מקסימום מכל צבע.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>bullet_color</code>. White is <code>(255, 255, 255)</code> — maximum of every color.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">bullet_color = (255, 255, 0)  # yellow</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">bullet_color = (255, 255, 255)  # white</span></pre>
+    </details>
+</div>
+
+<!-- Task 8 -->
+<div class="card">
+    <h2>Task 8</h2>
+    <div class="learn">
+        <div class="he">
+            אפשר <strong>לערבב</strong> צבעים! אדום + ירוק = <strong>כתום</strong>.<br>
+            <code>(255, 165, 0)</code> = אדום מלא + קצת ירוק + בלי כחול = כתום.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            You can <strong>mix</strong> colors! Red + some green = <strong>orange</strong>.<br>
+            <code>(255, 165, 0)</code> = full red + some green + no blue = orange.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הפוך את הטנק שלך לכתום.</span><br>
+        <span class="en">Make your tank orange.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שנה <code>tank_color</code> ל-<code>(255, 165, 0)</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Change <code>tank_color</code> to <code>(255, 165, 0)</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">tank_color = (0, 0, 255)  # blue</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">tank_color = (255, 165, 0)  # orange</span></pre>
+    </details>
+</div>
+
+<!-- Task 9 -->
+<div class="card">
+    <h2>Task 9</h2>
+    <div class="learn">
+        <div class="he">
+            עוד ערבובים:<br>
+            <code>(255, 0, 255)</code> = אדום + כחול = <strong>סגול</strong><br>
+            <code>(0, 255, 255)</code> = ירוק + כחול = <strong>תכלת</strong><br>
+            <code>(255, 255, 0)</code> = אדום + ירוק = <strong>צהוב</strong>
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            More mixes:<br>
+            <code>(255, 0, 255)</code> = red + blue = <strong>purple</strong><br>
+            <code>(0, 255, 255)</code> = green + blue = <strong>light blue</strong><br>
+            <code>(255, 255, 0)</code> = red + green = <strong>yellow</strong>
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הפוך את האויב לסגול.</span><br>
+        <span class="en">Make the enemy purple.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא <code>enemy_color</code>. סגול הוא <code>(255, 0, 255)</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>enemy_color</code>. Purple is <code>(255, 0, 255)</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">enemy_color = (220, 0, 0)  # red</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">enemy_color = (255, 0, 255)  # purple</span></pre>
+    </details>
+</div>
+
+<!-- Task 10 -->
+<div class="card">
+    <h2>Task 10</h2>
+    <p class="task-text">
+        <span class="he">תבחר צבעים שאתה אוהב — אחד לטנק שלך ואחד לאויב. נסה מספרים שלך!</span><br>
+        <span class="en">Pick colors you like — one for your tank and one for the enemy. Try your own numbers!</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שנה את <code>tank_color</code> ואת <code>enemy_color</code>. שים שלושה מספרים בין 0 ל-255.</p>
+        <hr class="lang-divider">
+        <p class="en">Change <code>tank_color</code> and <code>enemy_color</code>. Put three numbers between 0 and 255.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <p class="he">לדוגמה:</p>
+        <p class="en">For example:</p>
+        <pre><span class="change">tank_color = (0, 200, 200)  # teal
+enemy_color = (200, 0, 100)  # dark pink</span></pre>
+    </details>
+</div>
+
+<!-- Task 11 -->
+<div class="card">
+    <h2>Task 11</h2>
+    <p class="task-text">
+        <span class="he">הכדורים שלך איטיים מדי. הפוך אותם למהירים יותר.</span><br>
+        <span class="en">Your bullets are too slow. Make them faster.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא <code>bullet_speed</code>. שנה אותו למספר יותר גדול, כמו <code>12</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>bullet_speed</code>. Change it to a bigger number, like <code>12</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">bullet_speed = 7</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">bullet_speed = 12</span></pre>
+    </details>
+</div>
+
+<!-- Task 12 -->
+<div class="card">
+    <h2>Task 12</h2>
+    <p class="task-text">
+        <span class="he">הכדורים שלך קטנים מדי. הפוך אותם ליותר גדולים.</span><br>
+        <span class="en">Your bullets are too small. Make them bigger.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא <code>bullet_size</code>. שנה <code>6</code> למספר יותר גדול כמו <code>12</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>bullet_size</code>. Change <code>6</code> to a bigger number like <code>12</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">bullet_size = 6</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">bullet_size = 12</span></pre>
+    </details>
+</div>
+
+<!-- Task 13 -->
+<div class="card">
+    <h2>Task 13</h2>
+    <p class="task-text">
+        <span class="he">האויב זז לאט מדי. הפוך אותו למהיר יותר כדי שיהיה קשה יותר לפגוע בו.</span><br>
+        <span class="en">The enemy moves too slowly. Make it faster so it is harder to hit.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא <code>enemy_speed</code>. שנה <code>2</code> למספר יותר גדול כמו <code>5</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>enemy_speed</code>. Change <code>2</code> to a bigger number like <code>5</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">enemy_speed = 2</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">enemy_speed = 5</span></pre>
+    </details>
+</div>
+
+<!-- Task 14 -->
+<div class="card">
+    <h2>Task 14</h2>
+    <div class="learn">
+        <div class="he">
+            יש משתנה בשם <code>enemy_shoot_delay = 90</code>.<br>
+            המספר הזה קובע כמה זמן האויב מחכה בין יריות. מספר <strong>קטן</strong> = יורה <strong>מהר יותר</strong>. מספר <strong>גדול</strong> = יורה <strong>לאט יותר</strong>.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            There is a variable called <code>enemy_shoot_delay = 90</code>.<br>
+            This number controls how long the enemy waits between shots. A <strong>smaller</strong> number = shoots <strong>more often</strong>. A <strong>bigger</strong> number = shoots <strong>less often</strong>.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הפוך את האויב ליורה הרבה יותר מהר.</span><br>
+        <span class="en">Make the enemy shoot much more often.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שנה <code>enemy_shoot_delay</code> למספר קטן יותר, כמו <code>30</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Change <code>enemy_shoot_delay</code> to a smaller number, like <code>30</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">enemy_shoot_delay = 90</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">enemy_shoot_delay = 30</span></pre>
+    </details>
+</div>
+
+<!-- Task 15 -->
+<div class="card">
+    <h2>Task 15</h2>
+    <div class="learn">
+        <div class="he">
+            הטנק של האויב קטן ולכן קשה לפגוע בו. אפשר לשנות את הגודל שלו!<br>
+            <code>enemy_width</code> = כמה רחב. <code>enemy_height</code> = כמה גבוה.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            The enemy tank is small so it is hard to hit. You can change its size!<br>
+            <code>enemy_width</code> = how wide. <code>enemy_height</code> = how tall.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הפוך את הטנק של האויב לגדול יותר כדי שיהיה קל לפגוע בו.</span><br>
+        <span class="en">Make the enemy tank bigger so it is easier to hit.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שנה <code>enemy_width</code> ו-<code>enemy_height</code> למספרים יותר גדולים, כמו <code>60</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Change <code>enemy_width</code> and <code>enemy_height</code> to bigger numbers, like <code>60</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">enemy_width = 40
+enemy_height = 40</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">enemy_width = 60
+enemy_height = 60</span></pre>
+    </details>
+</div>
+
+<!-- Task 16 -->
+<div class="card">
+    <h2>Task 16</h2>
+    <div class="learn">
+        <div class="he">
+            עד עכשיו שינית משתנים שכבר קיימים. עכשיו אתה הולך <strong>ליצור משתנה חדש</strong>!<br><br>
+            כדי ליצור משתנה, פשוט כותבים שם, אחר כך <code>=</code>, אחר כך ערך:
+            <pre>title = "Tank Battle"</pre>
+            זה יוצר משתנה בשם <code>title</code> שמחזיק את הטקסט <code>"Tank Battle"</code>.<br>
+            טקסט נכנס בתוך גרשיים <code>"..."</code>. מספרים לא צריכים גרשיים.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            So far you changed variables that already existed. Now you will <strong>create a new variable</strong>!<br><br>
+            To create a variable, write a name, then <code>=</code>, then a value:
+            <pre>title = "Tank Battle"</pre>
+            This creates a variable called <code>title</code> that holds the text <code>"Tank Battle"</code>.<br>
+            Text goes inside quote marks <code>"..."</code>. Numbers don't need quotes.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הוסף שורה חדשה אחרי <code>bg_color</code>. צור משתנה בשם <code>title</code> עם הערך <code>"Tank Battle"</code>.</span><br>
+        <span class="en">Add a new line after <code>bg_color</code>. Create a variable called <code>title</code> with the value <code>"Tank Battle"</code>.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">אחרי השורה <code>bg_color = ...</code>, תוסיף שורה חדשה: <code>title = "Tank Battle"</code></p>
+        <hr class="lang-divider">
+        <p class="en">After the <code>bg_color = ...</code> line, add: <code>title = "Tank Battle"</code></p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <p class="he">אחרי השורה:</p>
+        <p class="en">After this line:</p>
+        <pre>bg_color = (0, 80, 0)  # dark green</pre>
+        <p class="he">תוסיף:</p>
+        <p class="en">Add:</p>
+        <pre><span class="change">title = "Tank Battle"</span></pre>
+        <p class="he">תריץ את המשחק. שום דבר לא השתנה! זה בסדר — יצרת את המשתנה, אבל אתה עדיין לא <strong>משתמש</strong> בו.</p>
+        <p class="en">Run the game. Nothing changed! That is OK — you created the variable, but you are not <strong>using</strong> it yet.</p>
+    </details>
+</div>
+
+<!-- Task 17 -->
+<div class="card">
+    <h2>Task 17</h2>
+    <div class="learn">
+        <div class="he">
+            יצרת את <code>title</code> אבל שום דבר לא קרה. זה כי המחשב רק שמר את הערך — הוא לא <strong>עשה</strong> איתו שום דבר עדיין.<br><br>
+            כדי להראות טקסט על המסך, משתמשים בקוד הזה בתוך פונקציית <code>draw</code>:
+            <pre>    screen.draw.text(title, (250, 240), color="white", fontsize=30)</pre>
+            רואה? כותבים <code>title</code> במקום <code>"Tank Battle"</code>. שם המשתנה הוא הערך!
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            You created <code>title</code> but nothing happened. That is because the computer only stored the value — it did not <strong>do</strong> anything with it yet.<br><br>
+            To show text on screen, use this code inside the <code>draw</code> function:
+            <pre>    screen.draw.text(title, (250, 240), color="white", fontsize=30)</pre>
+            See? You write <code>title</code> instead of <code>"Tank Battle"</code>. The variable name IS the value!
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">הוסף את השורה הזו בסוף פונקציית <code>draw</code> (אחרי שורות ה-score). תוודא שהיא מתחילה עם 4 רווחים!</span><br>
+        <span class="en">Add this line at the end of the <code>draw</code> function (after the score lines). Make sure it starts with 4 spaces!</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא את פונקציית <code>draw</code>. אחרי השורה האחרונה בתוכה, תוסיף את שורת ה-<code>screen.draw.text</code>. חייב להתחיל עם 4 רווחים.</p>
+        <hr class="lang-divider">
+        <p class="en">Find the <code>draw</code> function. After the last line inside it, add the <code>screen.draw.text</code> line. It must start with 4 spaces.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <p class="he">בסוף פונקציית <code>draw</code>, תוסיף:</p>
+        <p class="en">At the end of the <code>draw</code> function, add:</p>
+        <pre><span class="change">    screen.draw.text(title, (250, 240), color="white", fontsize=30)</span></pre>
+    </details>
+</div>
+
+<!-- Task 18 -->
+<div class="card">
+    <h2>Task 18</h2>
+    <div class="learn">
+        <div class="he">
+            עכשיו המסך מראה "Tank Battle". איפה משנים את זה?<br>
+            <strong>למעלה</strong>, איפה שיצרת את המשתנה! זה הכוח של משתנים — משנים את הערך במקום אחד.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            Now the screen shows "Tank Battle". Where do you change it?<br>
+            At the <strong>top</strong>, where you created the variable! That is the power of variables — you change the value in one place.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">שנה את הכותרת למשהו שאתה רוצה — השם שלך, או כל דבר אחר!</span><br>
+        <span class="en">Change the title to anything you want — your name, or anything else!</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא <code>title = "Tank Battle"</code> למעלה. שנה את הטקסט בתוך הגרשיים.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>title = "Tank Battle"</code> at the top. Change the text inside the quotes.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">title = "Tank Battle"</span></pre>
+        <p>Change to whatever you want:</p>
+        <pre><span class="change">title = "Super Tank!"</span></pre>
+    </details>
+</div>
+
+<!-- Task 19 -->
+<div class="card">
+    <h2>Task 19</h2>
+    <div class="learn">
+        <div class="he">
+            הכותרת לבנה. אפשר ליצור משתנה חדש לצבע שלה ולהשתמש בו!<br>
+            כבר יצרת משתנה (task 16) וכבר השתמשת בו (task 17). עכשיו תעשה את שניהם ביחד.
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            The title is white. You can create a new variable for its color and use it!<br>
+            You already created a variable (task 16) and used it (task 17). Now do both together.
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">צור משתנה חדש <code>title_color</code> עם צבע שאתה אוהב, ותשתמש בו בשורת הטקסט במקום <code>"white"</code>.</span><br>
+        <span class="en">Create a new variable <code>title_color</code> with a color you like, and use it in the text line instead of <code>"white"</code>.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שלב 1: ליד <code>title</code> למעלה, תוסיף <code>title_color = (255, 255, 0)</code>.<br>
+        שלב 2: בשורת <code>screen.draw.text</code>, תחליף <code>color="white"</code> ב-<code>color=title_color</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Step 1: Near <code>title</code> at the top, add <code>title_color = (255, 255, 0)</code>.<br>
+        Step 2: In the <code>screen.draw.text</code> line, change <code>color="white"</code> to <code>color=title_color</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <p class="he">למעלה, ליד title:</p>
+        <p class="en">At the top, near title:</p>
+        <pre><span class="change">title_color = (255, 255, 0)  # yellow</span></pre>
+        <p class="he">בפונקציית draw, שנה:</p>
+        <p class="en">In the draw function, change:</p>
+        <pre><span class="old">    screen.draw.text(title, (250, 240), color="white", fontsize=30)</span></pre>
+        <p>To:</p>
+        <pre>    screen.draw.text(title, (250, 240), color=<span class="change">title_color</span>, fontsize=30)</pre>
+    </details>
+</div>
+
+<!-- Task 20 -->
+<div class="card">
+    <h2>Task 20</h2>
+    <div class="learn">
+        <div class="he">
+            בתחתית הקוד יש את זה:
+            <pre>def on_key_down(key):
+    ...
+    if key == keys.SPACE and not bullet_active:</pre>
+            זו <strong>פונקציה</strong> — בלוק קוד עם שם. היא רצה כל פעם שלוחצים על מקש.<br>
+            ה-<code>if</code> בודק: לחצת על <strong>רווח</strong>? אם כן, תירה!
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            At the bottom of the code you see:
+            <pre>def on_key_down(key):
+    ...
+    if key == keys.SPACE and not bullet_active:</pre>
+            This is a <strong>function</strong> — a block of code with a name. It runs every time you press a key.<br>
+            The <code>if</code> checks: did you press <strong>Space</strong>? If yes, shoot!
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">שנה את מקש הירי מרווח לחץ למעלה.</span><br>
+        <span class="en">Change the shoot key from Space to the Up arrow.</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">מצא <code>keys.SPACE</code> ושנה אותו ל-<code>keys.UP</code>.</p>
+        <hr class="lang-divider">
+        <p class="en">Find <code>keys.SPACE</code> and change it to <code>keys.UP</code>.</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <pre><span class="old">    if key == keys.SPACE and not bullet_active:</span></pre>
+        <p>Change to:</p>
+        <pre><span class="change">    if key == keys.UP and not bullet_active:</span></pre>
+        <p class="he">עכשיו לוחצים חץ למעלה כדי לירות! אפשר לשנות חזרה לרווח אם אתה מעדיף.</p>
+        <p class="en">Now press Up arrow to shoot! You can change it back to SPACE if you prefer.</p>
+    </details>
+</div>
+
+<!-- Task 21 -->
+<div class="card">
+    <h2>Task 21</h2>
+    <div class="learn">
+        <div class="he">
+            כל הכבוד, אתה מתכנת! 🎉 בוא נחזור על מה שלמדת:
+            <ul>
+                <li><strong>משתנה</strong> הוא שם שמחזיק ערך: <code>tank_speed = 5</code></li>
+                <li>הסימן <code>=</code> אומר "שים את הערך הזה בשם הזה"</li>
+                <li>להשתמש בשם המשתנה זה <strong>אותו דבר</strong> כמו להשתמש בערך ישירות</li>
+                <li>משתנים שימושיים כי משנים את הערך <strong>במקום אחד</strong></li>
+                <li>אפשר <strong>ליצור משתנים חדשים</strong> — פשוט כותבים <code>שם = ערך</code></li>
+                <li>צבעים הם <strong>שלושה מספרים</strong>: <code>(אדום, ירוק, כחול)</code> מ-0 עד 255</li>
+                <li><strong>פונקציה</strong> היא בלוק קוד עם שם, כמו <code>def draw():</code></li>
+            </ul>
+        </div>
+        <hr class="lang-divider">
+        <div class="en">
+            Great job, you are a programmer! 🎉 Let's review what you learned:
+            <ul>
+                <li>A <strong>variable</strong> is a name that holds a value: <code>tank_speed = 5</code></li>
+                <li>The <code>=</code> sign means "put this value into this name"</li>
+                <li>Using a variable name is <strong>the same</strong> as using the value directly</li>
+                <li>Variables are useful because you change the value in <strong>one place</strong></li>
+                <li>You can <strong>create new variables</strong> — just write <code>name = value</code></li>
+                <li>Colors are <strong>three numbers</strong>: <code>(red, green, blue)</code>, each 0 to 255</li>
+                <li>A <strong>function</strong> is a block of code with a name, like <code>def draw():</code></li>
+            </ul>
+        </div>
+    </div>
+    <p class="task-text">
+        <span class="he">בחר צבעים, מהירויות, וגדלים שאתה אוהב. תשחק ותיהנה!</span><br>
+        <span class="en">Pick colors, speeds, and sizes you like. Play and have fun!</span>
+    </p>
+    <details>
+        <summary>💡 Hint</summary>
+        <p class="he">שנה את כל המשתנים למעלה — אתה יודע איך!</p>
+        <hr class="lang-divider">
+        <p class="en">Change all the variables at the top — you know how!</p>
+    </details>
+    <details>
+        <summary>👀 Show me how</summary>
+        <p class="he">לדוגמה:</p>
+        <p class="en">For example:</p>
+        <pre><span class="change">tank_color = (0, 255, 255)    # light blue tank
+tank_speed = 8                # fast tank
+enemy_color = (255, 100, 0)   # orange enemy
+enemy_speed = 4               # fast enemy
+bullet_color = (255, 255, 255) # white bullets
+bullet_speed = 15             # super fast bullets
+bullet_size = 10              # big bullets
+bg_color = (20, 20, 50)      # dark blue battlefield</span></pre>
+    </details>
+</div>
+
+</body>
+</html>
